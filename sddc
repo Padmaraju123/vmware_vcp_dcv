@@ -1,0 +1,4 @@
+what are the system resources and hardware that ESXI requires?
+  => At least 2 cpu cores
+  => NX/ND bit to be enabled for the cpu in BIOS
+  => Minimum 4GB physical RAM
